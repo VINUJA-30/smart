@@ -1,0 +1,5 @@
+{
+  "name": "Smart Hospital Bed Allocation and Tracking System",
+  "description": "A comprehensive web-based application for hospitals to manage, allocate, and track bed availability in real time, featuring role-based access control and analytics.",
+  "requestFramePermissions": []
+}
